@@ -110,9 +110,6 @@ The member function `.allocate()` sets `p` to point to an array of length `lengt
 If you pass `true` to `allocate` it performs a check to check if the pointer is `null` and only allocates if this is the case.
 By default this check does not occur and memory is allocated no matter what.
 
-Now, notice the object `serializable`, it is a thread-local global object of type `Serializer` for exactly this purpose.
-You shouldn't ever have to create another instance of the `Serializer` class (we didn't make `Serializer` a singleton since there's no real reason to).
-
 Let's create an example class to serialize:
 
 ```cpp
